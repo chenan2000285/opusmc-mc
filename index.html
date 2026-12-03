@@ -1,19 +1,4 @@
-<!DOCTYPE html><meta charset="utf-8"><title>OpusMC 部署不完整</title>'
-        . '<body style="font:16px/1.6 sans-serif;max-width:640px;margin:8vh auto;padding:0 20px">'
-        . '<h2>部署不完整</h2><p>找不到 <code>js/</code> 目录。</p>'
-        . '<p>请把压缩包里的整个 <code>MC</code> 文件夹（含 <code>index.php</code> 和 <code>js/</code>）'
-        . '一起上传到服务器，而不是只传 <code>index.php</code>。</p>';
-    exit;
-}
-
-/* ---------- 响应头 ---------- */
-header('Content-Type: text/html; charset=utf-8');
-header('X-Content-Type-Options: nosniff');
-header('X-Frame-Options: SAMEORIGIN');
-header('Referrer-Policy: no-referrer');
-/* 入口 HTML 不缓存，保证更新后立即生效；JS 由 .htaccess 做长缓存 + ?v= 控制 */
-header('Cache-Control: no-cache, must-revalidate');
-?><!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
