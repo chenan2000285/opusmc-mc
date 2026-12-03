@@ -50,7 +50,7 @@ class TitleScreen extends MenuScreen {
     Font.center(c, this.splash, 0, -8, '#FFFF00');
     c.restore();
     Font.draw(c, 'Minecraft JS 复刻 v4 (MC2)', 2, ui.h - 10, '#FFFFFF');
-    const t = '部署于 users.66ghz.com/MC2';
+    const t = 'mc.chenan.eu.cc';
     Font.draw(c, t, ui.w - Font.width(t) - 2, ui.h - 10, '#FFFFFF');
     // 模组标题钩子
     this.game.mods && this.game.mods.fire('titleDraw', ui, this.game);
