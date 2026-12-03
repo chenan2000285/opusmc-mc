@@ -1,0 +1,15 @@
+# local secrets
+config.local.php
+
+# runtime data
+data/rooms/
+data/mods/m-*.json
+data/mods/.rate/
+data/mods/.used-captcha.json
+data/mods/.index.lock
+
+# release artifacts / OS noise
+MC-fixed*.zip
+*.log
+.DS_Store
+Thumbs.db
